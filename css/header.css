@@ -1,0 +1,16 @@
+header {
+    text-align: center;
+    background: url('../images/moonheader.jpg') no-repeat center/cover, #000; /* Moon Knight themed image */
+    color: white;
+    padding: 30px;
+    min-height: 250px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+header h1, header h2 {
+    margin: 0;
+    padding: 5px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}

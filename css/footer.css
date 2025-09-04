@@ -1,0 +1,41 @@
+/* Footer Styles */
+footer {
+    display: flex;
+    justify-content: space-between;
+    background: #000; /* Black footer */
+    color: white;
+    padding: 10px 20px;
+    margin-top: auto;
+}
+
+.footer-section h3 {
+    margin-bottom: 10px;
+    color: #e6e6e6; /* Light grey footer headings */
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li a {
+    color: #e6e6e6; /* Light grey links */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+    color: white; /* Brighter white on hover */
+}
+
+/* Responsive Footer */
+@media (max-width: 600px) {
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    footer .footer-section {
+        margin-bottom: 10px;
+    }
+}

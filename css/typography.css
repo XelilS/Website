@@ -1,0 +1,62 @@
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #333; /* Dark background for tables */
+    color: #e6e6e6; /* Light text for readability */
+}
+
+table th, table td {
+    padding: 10px;
+    border: 1px solid #555; /* Medium grey border */
+    text-align: left;
+}
+
+table th {
+    background-color: #444; /* Darker grey for table headers */
+    font-weight: bold;
+}
+
+table tr:nth-child(even) {
+    background-color: #3a3a3a; /* Slightly lighter grey for even rows */
+}
+
+table tr:hover {
+    background-color: #555; /* Highlight on row hover */
+}
+
+/* Highlights and Diagrams */
+.highlight {
+    background-color: #444; /* Darker grey background for highlighted sections */
+    padding: 5px;
+    border-radius: 5px;
+    color: #fff; /* White text for visibility */
+}
+
+.diagram {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    margin-top: 20px;
+}
+
+/* Code Snippets */
+code {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #333; /* Dark background for code */
+    color: #e6e6e6; /* Light grey text */
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+/* Blockquotes */
+blockquote {
+    background-color: #444; /* Dark grey background for blockquotes */
+    padding: 15px;
+    border-left: 5px solid #e6e6e6; /* Light grey left border */
+    margin: 20px 0;
+    font-style: italic;
+    color: #ddd; /* Lighter text for blockquotes */
+}

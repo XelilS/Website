@@ -1,0 +1,44 @@
+/* Form Styles */
+form {
+    display: grid;
+    gap: 10px;
+    max-width: 400px;
+    margin: auto;
+    background: #1c1c1c; /* Dark grey form background */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    border: 2px solid #e6e6e6; /* Light grey border */
+    margin-bottom: 1rem;
+}
+
+form label {
+    font-weight: bold;
+    color: white; /* Bright text for contrast */
+}
+
+form input, form select, form button {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #555; /* Medium grey border */
+    border-radius: 4px;
+    background: #000; /* Black input background */
+    color: #e6e6e6; /* Light grey text */
+}
+
+form input:focus, form select:focus {
+    border-color: #e6e6e6; /* Highlight border with light grey */
+    outline: none;
+}
+
+form button {
+    background: #444; /* Dark grey button */
+    color: white;
+    cursor: pointer;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background: #555; /* Slightly lighter grey on hover */
+}

@@ -1,0 +1,91 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #1c1c1c; /* Dark grey background for a Moon Knight vibe */
+    color: #e6e6e6; /* Light grey text for readability */
+}
+
+main {
+    padding-left: 15px; /* Add padding inside the main content area */
+    padding-right: 10px;
+}
+
+
+header {
+    text-align: center;
+    background: url('../images/moonheader.jpg') no-repeat center/cover, #000; /* Moon Knight themed image */
+    color: white;
+    padding: 30px;
+    min-height: 250px; /* Adjust this value for the desired height */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+header h1, header h2 {
+    margin: 0;
+    padding: 5px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+/* Floating Image */
+.float-image {
+    float: left;
+    margin: 10px 20px 10px 0;
+    max-width: 20%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* Byline Styles */
+.byline {
+    display: flex;
+    flex-direction: column; /* Stack the image and text vertically */
+    align-items: center;    /* Center-align the content */
+    gap: 10px;              /* Add spacing between the image and text */
+    border-top: 2px solid #555;
+    padding-top: 20px;
+    margin-top: 30px;
+}
+
+
+.byline img {
+    border-radius: 50%;      /* Keep the circular shape */
+    max-width: 100px;        /* Reduce the size slightly */
+    height: auto;            /* Maintain aspect ratio */
+    border: 2px solid #e6e6e6; /* Keep the border */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5); /* Add a subtle shadow for consistency */
+}
+
+
+/* Floating Image in Article */
+.float-image2 {
+    float: left;
+    margin: 152px -295px 10px 0;
+    max-width: 15%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* Page-Specific Styles */
+.page-images {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.page-images img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+    max-height: 200px; /* Limit image height for better balance */
+}
